@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sleep Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>🌙 Sleep Quality Predictor</h1>
+
+    <form action="/predict" method="post">
+        <input type="number" name="sleep" placeholder="Sleep Hours" required>
+        <input type="number" name="stress" placeholder="Stress Level (0-10)" required>
+        <input type="number" name="screen" placeholder="Screen Time (mins)" required>
+        <input type="number" name="exercise" placeholder="Exercise (mins)" required>
+
+        <button type="submit">Predict</button>
+    </form>
+</div>
+
+</body>
+</html>

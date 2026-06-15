@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Sleep Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='result.css') }}">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🌙 Sleep Quality Result</h1>
+
+    <div class="status">{{ result }}</div>
+    <p class="subtitle">{{ tip }}</p>
+
+    <!-- Sleep -->
+    <div class="card">
+        <div class="label">
+            Sleep <span>{{ sleep }} hrs</span>
+        </div>
+        <div class="progress">
+            <div class="bar sleep" style="width:{{ sleep_p }}%">{{ sleep_p }}%</div>
+        </div>
+        <p class="rating">
+            {% if sleep_p > 75 %} Excellent
+            {% elif sleep_p > 50 %} Good
+            {% else %} Low
+            {% endif %}
+        </p>
+    </div>
+
+    <!-- Stress -->
+    <div class="card">
+        <div class="label">
+            Stress <span>{{ stress }}/10</span>
+        </div>
+        <div class="progress">
+            <div class="bar stress" style="width:{{ stress_p }}%">{{ stress_p }}%</div>
+        </div>
+        <p class="rating">
+            {% if stress_p < 40 %} Low
+            {% elif stress_p < 70 %} Moderate
+            {% else %} High
+            {% endif %}
+        </p>
+    </div>
+
+    <!-- Screen -->
+    <div class="card">
+        <div class="label">
+            Screen <span>{{ screen }} mins</span>
+        </div>
+        <div class="progress">
+            <div class="bar screen" style="width:{{ screen_p }}%">{{ screen_p }}%</div>
+        </div>
+        <p class="rating">
+            {% if screen_p < 40 %} Good
+            {% elif screen_p < 70 %} Moderate
+            {% else %} High
+            {% endif %}
+        </p>
+    </div>
+
+    <!-- Exercise -->
+    <div class="card">
+        <div class="label">
+            Exercise <span>{{ exercise }} mins</span>
+        </div>
+        <div class="progress">
+            <div class="bar exercise" style="width:{{ exercise_p }}%">{{ exercise_p }}%</div>
+        </div>
+        <p class="rating">
+            {% if exercise_p > 70 %} Excellent
+            {% elif exercise_p > 40 %} Good
+            {% else %} Low
+            {% endif %}
+        </p>
+    </div>
+
+    <a href="/" class="btn">🔄 Try Again</a>
+
+</div>
+
+</body>
+</html>

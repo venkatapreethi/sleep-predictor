@@ -1,0 +1,56 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI';
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+    color: white;
+}
+
+.container {
+    width: 400px;
+    margin: 50px auto;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.05);
+    text-align: center;
+}
+
+.status {
+    background: rgba(0,255,150,0.2);
+    padding: 10px;
+    border-radius: 20px;
+    display: inline-block;
+}
+
+.card {
+    margin-top: 20px;
+    text-align: left;
+}
+
+.progress {
+    background: #333;
+    border-radius: 20px;
+    height: 20px;
+}
+
+.bar {
+    height: 20px;
+    border-radius: 20px;
+    text-align: right;
+    padding-right: 5px;
+    font-size: 12px;
+}
+
+.sleep { background: #00c6ff; }
+.stress { background: #ff758c; }
+.screen { background: #f7971e; }
+.exercise { background: #00f260; }
+
+.btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 20px;
+    background: #00c6ff;
+    border-radius: 20px;
+    text-decoration: none;
+    color: white;
+}

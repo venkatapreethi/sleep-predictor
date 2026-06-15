@@ -1,0 +1,39 @@
+body {
+    background: linear-gradient(to right, #0f2027, #203a43, #2c5364);
+    font-family: 'Poppins', sans-serif;
+    text-align: center;
+    color: white;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+input {
+    display: block;
+    margin: 15px auto;
+    padding: 12px;
+    width: 250px;
+    border-radius: 10px;
+    border: none;
+}
+
+button, .btn {
+    padding: 12px 25px;
+    background: #00c6ff;
+    border: none;
+    border-radius: 20px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.result {
+    font-size: 30px;
+    color: #0091ff;
+}
+
+.tip {
+    font-size: 18px;
+    margin: 20px;
+}
